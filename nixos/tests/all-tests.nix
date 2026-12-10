@@ -1421,6 +1421,7 @@ in
     (handleTestOn [ "x86_64-linux" ] ./openstack-image.nix { }).userdata or { };
   opentabletdriver = runTest ./opentabletdriver.nix;
   opentelemetry-collector = runTest ./opentelemetry-collector.nix;
+  opentodo = runTest ./web-apps/opentodo.nix;
   opentelemetry-collector-validate = pkgs.callPackage ./opentelemetry-collector-validate.nix {
     inherit evalSystem;
   };
